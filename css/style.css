@@ -1,28 +1,86 @@
 .img-card-fit {
-    object-fit: cover;
-    width: 100%;
-    height: auto;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
 }
 
 .img-cont {
-    height: 200px;
-    overflow: hidden;
-    background-color: beige;
+  height: 200px;
+  overflow: hidden;
+  background-color: beige;
 }
 
-.card-content{
-    height: 150px;
-    overflow: auto;
+.card-content {
+  height: 150px;
+  overflow: auto;
 }
 
 main {
-    min-height: calc(100vh - 100px);
-  }
-
-.checked{
-    color: orange;
+  min-height: calc(100vh - 100px);
 }
 
-.offcanvas-top{
-    height: fit-content;
+.checked {
+  color: orange;
+}
+
+.offcanvas-top {
+  height: fit-content;
+}
+body {
+  background-color: #121212;
+  color: #fff;
+}
+
+.movie-item {
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border: 1px solid #444;
+  margin-bottom: 5px;
+}
+
+.movie-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.star-rating {
+  color: #ffc107;
+}
+
+.offcanvas {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+.genre-badge {
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.dropdown-menu-dark {
+  background-color: #343a40;
+}
+
+.dropdown-item-text {
+  color: #f8f9fa !important;
+}
+
+#inputBuscar {
+  background-color: #2d2d2d;
+  border: 1px solid #444;
+  color: #fff;
+}
+
+#inputBuscar::placeholder {
+  color: #aaa;
+}
+
+#inputBuscar:focus {
+  background-color: #2d2d2d;
+  border-color: #0d6efd;
+  color: #fff;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.btn-close-white {
+  filter: invert(1) grayscale(100%) brightness(200%);
 }
